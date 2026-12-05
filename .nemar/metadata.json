@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-DensityvSparsefNIRS_WordColorStroop_HD_Anderson_2025",
-  "description": "This dataset contains high-density, multi-distance functional near-infrared spectroscopy (fNIRS) recordings collected while participants performed a word-color Stroop task. It was designed to compare high-density with sparse fNIRS measurement configurations for detecting task-related brain activity. The data are organized in BIDS format.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired with a high-density, multidistance montage during a word-color Stroop task. It was collected to compare high-density and sparse fNIRS measurement approaches for detecting task-related brain activity. The data are organized in BIDS format and mirrored from OpenNeuro.",
   "methods_description": "High-density multi-distance fNIRS was used to acquire brain activity measurements during a Word-Color Stroop task. The study employed both high-density and sparse fNIRS configurations to compare detection sensitivity of brain activity.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -13,7 +13,9 @@
     "Laura Carlton": {
       "orcid": "0009-0008-0337-686X"
     },
-    "Sreekanth Kura": {},
+    "Sreekanth Kura": {
+      "orcid": "0000-0002-8071-3259"
+    },
     "Walker J. O'Brien": {
       "orcid": "0009-0006-0920-3869"
     },
@@ -35,23 +37,18 @@
       "term": "fNIRS"
     },
     {
-      "term": "Stroop task"
-    },
-    {
       "term": "high-density"
     },
     {
-      "term": "multi-distance"
+      "term": "Stroop task"
+    },
+    {
+      "term": "multidistance"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Stroop Test",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D057190"
     }
   ],
   "related_identifiers": [
@@ -66,13 +63,18 @@
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "10.1101/2025.03.12.642917",
-      "identifier_type": "DOI",
+      "identifier": "https://nemar.org/dataset/on006460",
+      "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
     {
-      "identifier": "https://nemar.org/dataset/on006460",
-      "identifier_type": "URL",
+      "identifier": "10.18112/openneuro.ds006460.v1.0.1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1117/1.NPh.12.3.035010",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -98,10 +100,11 @@
   ],
   "formats": [
     ".json",
+    ".jsonl",
     ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e5eff48f41ac310e491f143eebbd308ceef44be9cebb4a69fcf4fe83f67bcd76"
+  "source_hash": "09041d6185a156e2040286cfe29fe3a007bed78556d2e092ad31fc31d197c7d5"
 }
