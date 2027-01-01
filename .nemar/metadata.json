@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "High-DensityvSparsefNIRS_WordColorStroop_HD_Anderson_2025",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings acquired with a high-density, multidistance montage during a word-color Stroop task. It was collected to compare high-density and sparse fNIRS measurement approaches for detecting task-related brain activity. The data are organized in BIDS format and mirrored from OpenNeuro.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings collected during a word-color Stroop task using high-density multidistance and sparse measurement configurations. It supports comparison of high-density and sparse fNIRS in detecting task-related brain activity. The data are organized in BIDS format and mirrored on NEMAR from OpenNeuro.",
   "methods_description": "High-density multi-distance fNIRS was used to acquire brain activity measurements during a Word-Color Stroop task. The study employed both high-density and sparse fNIRS configurations to compare detection sensitivity of brain activity.",
   "license": "CC0",
   "dataset_type": "raw",
@@ -37,7 +37,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "high-density"
+      "term": "high-density fNIRS"
     },
     {
       "term": "Stroop task"
